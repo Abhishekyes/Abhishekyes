@@ -27,7 +27,6 @@
 Project | Description
 ---|---
 [Voice Interview Trainer](https://github.com/Abhishekyes/voice-interview-trainer) | Mock interview trainer for Data Scientist / AI Engineer / MLOps roles, with graded feedback and a live voice interview mode
-[HomeTiger A/B Testing Platform](https://github.com/Abhishekyes/hometiger-ab-testing-platform) | A/B testing and experimentation toolkit for an e-commerce ad platform (CPC / CPO / CPM), tracked in MLflow and tested in CI
 [Uber Ride Completion MLOps](https://github.com/Abhishekyes/uber-ride-mlops) | End-to-end MLOps project (DVC, MLflow, FastAPI, Docker, GitHub Actions) built around a proven data-leakage finding
 [Vrox Voice Agent](https://github.com/Abhishekyes/vrox-voice-agent) | Free, local Hindi/English voice companion using Whisper STT + Ollama LLM + edge-tts
 [Bedrock AWS RAG Agent](https://github.com/Abhishekyes/bedrock-aws-rag-intelligent-agent) | Intelligent RAG agent built on AWS Bedrock
